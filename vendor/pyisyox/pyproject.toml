@@ -1,0 +1,9 @@
+[build-system]
+# No downloads: offline_build.py uses only the standard library.
+requires = []
+build-backend = "offline_build"
+backend-path = ["."]
+
+[project]
+name = "pyisyox"
+version = "1.0.0b0+mike2"
